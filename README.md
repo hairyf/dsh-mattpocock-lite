@@ -24,3 +24,5 @@ dsh plugin --profile web add dsh-mattpocock-lite
 ## License
 
 [MIT](./LICENSE.md)
+
+Thanks to [Matt Pocock's skills](https://github.com/mattpocock/skills).
