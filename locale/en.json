@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Matt Pocock Lite",
+    "description": "Adds Matt Pocock's official skills to the / menu in functional groups and installs them into DSH's skills directory. Supports per-skill switches, source updates, and local conflict replacement."
+  }
+}

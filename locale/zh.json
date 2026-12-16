@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Matt Pocock Lite",
+    "description": "把 Matt Pocock 的官方技能按功能组加入 / 指令菜单并安装到 DSH 技能目录。支持按技能开关、来源更新与本地冲突替换。"
+  }
+}
