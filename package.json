@@ -1,7 +1,7 @@
 {
   "name": "dsh-mattpocock-lite",
   "type": "module",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "packageManager": "pnpm@12.29.0",
   "description": "Minimal Matt Pocock skills integration for DeepSeek Harness: grouped commands in the / menu, the upstream plugin's official skills in the official skills directory, per-skill switches, and local conflict replacement.",
   "author": "Hairy <wwu710632@gmail.com>",
@@ -43,7 +43,7 @@
   ],
   "engines": {
     "node": ">=22.19.0",
-    "dsh": ">=0.3.0-alpha.1"
+    "dsh": "^0.4.0-rc.1"
   },
   "dsh": {
     "bundle": {
@@ -53,8 +53,8 @@
       "platform": "web",
       "inject": [
         "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-client-input-trigger",
         "@deepseek-ai/dsh-client-locale",
-        "@deepseek-ai/dsh-client-ui-input-trigger",
         "@deepseek-ai/dsh-client-ui-layout",
         "@deepseek-ai/dsh-client-ui-renderer",
         "@deepseek-ai/dsh-client-ui-plugin-manager"
@@ -73,13 +73,13 @@
   },
   "devDependencies": {
     "@antfu/eslint-config": "^9.1.0",
-    "@deepseek-ai/cordis": "4.2.0-alpha.4",
-    "@deepseek-ai/dsh-client-locale": "0.3.0-alpha.1",
-    "@deepseek-ai/dsh-client-ui-input-trigger": "0.3.0-alpha.1",
-    "@deepseek-ai/dsh-client-ui-layout": "0.3.0-alpha.1",
-    "@deepseek-ai/dsh-client-ui-plugin-manager": "0.3.0-alpha.1",
-    "@deepseek-ai/dsh-client-ui-renderer": "0.3.0-alpha.1",
-    "@deepseek-ai/dsh-client-ui-slots": "0.3.0-alpha.1",
+    "@deepseek-ai/cordis": "4.3.0",
+    "@deepseek-ai/dsh-client-input-trigger": "0.4.0-rc.1",
+    "@deepseek-ai/dsh-client-locale": "0.4.0-rc.1",
+    "@deepseek-ai/dsh-client-ui-layout": "0.4.0-rc.1",
+    "@deepseek-ai/dsh-client-ui-plugin-manager": "0.4.0-rc.1",
+    "@deepseek-ai/dsh-client-ui-renderer": "0.4.0-rc.1",
+    "@deepseek-ai/dsh-client-ui-slots": "0.4.0-rc.1",
     "@types/node": "^26.1.1",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
